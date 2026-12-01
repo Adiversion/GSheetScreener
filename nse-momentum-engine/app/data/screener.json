@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01 05:43 IST",
+  "timestamp": "2026-12-01 06:55 IST",
   "trade_date": "2026-11-30",
   "total_screened": 500,
   "total_qualified": 110,
@@ -7,9 +7,9 @@
     "benchmark": "Nifty 500",
     "ticker": "^CRSLDX",
     "regime": "CORRECTION_WATCH",
-    "nifty_cmp": 23949.35,
-    "sma_50": 22654.06,
-    "sma_200": 22812.0,
+    "nifty_cmp": 24389.8,
+    "sma_50": 22692.31,
+    "sma_200": 22816.28,
     "allow_new_entries": true,
     "state_0_stop_pct": 0.07,
     "description": "Nifty 500 consolidating above 200 SMA. Stage-2 breakout candidates active with dynamic stops."
