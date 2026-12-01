@@ -1,13 +1,24 @@
 [
   {
+    "date": "2026-11-30",
+    "display_date": "30 Nov 2026",
+    "is_today": false,
+    "is_latest": true,
+    "winner": "CUPID",
+    "cmp": 389.5,
+    "cms": 95.3,
+    "total_qualified": 110,
+    "regime": "CORRECTION_WATCH"
+  },
+  {
     "date": "2026-11-27",
     "display_date": "27 Nov 2026",
     "is_today": false,
-    "is_latest": true,
-    "winner": "DLF",
-    "cmp": 807.8,
-    "cms": 79.6,
-    "total_qualified": 100,
+    "is_latest": false,
+    "winner": "CUPID",
+    "cmp": 389.5,
+    "cms": 95.3,
+    "total_qualified": 110,
     "regime": "CORRECTION_WATCH"
   },
   {
