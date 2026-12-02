@@ -1,9 +1,20 @@
 [
   {
+    "date": "2026-12-02",
+    "display_date": "02 Dec 2026",
+    "is_today": true,
+    "is_latest": true,
+    "winner": "MARINE",
+    "cmp": 452.6,
+    "cms": 20.4,
+    "total_qualified": 112,
+    "regime": "CORRECTION_WATCH"
+  },
+  {
     "date": "2026-12-01",
     "display_date": "01 Dec 2026",
     "is_today": false,
-    "is_latest": true,
+    "is_latest": false,
     "winner": "BBOX",
     "cmp": 935.25,
     "cms": 51.4,
