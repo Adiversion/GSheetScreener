@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2026-12-02 17:26 IST",
+  "timestamp": "2026-12-02 18:03 IST",
   "trade_date": "2026-11-30",
   "trade_date_display": "30-Nov-2026",
   "is_today": false,
@@ -315,7 +315,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2026-12-02 17:26 IST",
+      "TIMESTAMP": "2026-12-02 18:03 IST",
       "SYMBOL": "THELEELA",
       "CMP": 709.85,
       "CMS_SCORE": 77.4,
@@ -340,7 +340,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-02 17:26 IST",
+      "TIMESTAMP": "2026-12-02 18:03 IST",
       "SYMBOL": "PHOENIXLTD",
       "CMP": 2331.6,
       "CMS_SCORE": 83.6,
@@ -365,7 +365,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-02 17:26 IST",
+      "TIMESTAMP": "2026-12-02 18:03 IST",
       "SYMBOL": "GLAND",
       "CMP": 3468.8,
       "CMS_SCORE": 75.4,
@@ -390,7 +390,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-02 17:26 IST",
+      "TIMESTAMP": "2026-12-02 18:03 IST",
       "SYMBOL": "LUMAXTECH",
       "CMP": 2499.3,
       "CMS_SCORE": 73.2,
