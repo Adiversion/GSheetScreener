@@ -1,13 +1,24 @@
 [
   {
+    "date": "2026-12-01",
+    "display_date": "01 Dec 2026",
+    "is_today": false,
+    "is_latest": true,
+    "winner": "BBOX",
+    "cmp": 935.25,
+    "cms": 51.4,
+    "total_qualified": 116,
+    "regime": "CORRECTION_WATCH"
+  },
+  {
     "date": "2026-11-30",
     "display_date": "30 Nov 2026",
     "is_today": false,
-    "is_latest": true,
-    "winner": "INDHOTEL",
-    "cmp": 894.3,
-    "cms": 71.0,
-    "total_qualified": 116,
+    "is_latest": false,
+    "winner": "THELEELA",
+    "cmp": 709.85,
+    "cms": 77.4,
+    "total_qualified": 117,
     "regime": "CORRECTION_WATCH"
   },
   {
