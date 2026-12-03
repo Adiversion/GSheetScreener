@@ -1,9 +1,20 @@
 [
   {
-    "date": "2026-12-02",
-    "display_date": "02 Dec 2026",
+    "date": "2026-12-03",
+    "display_date": "03 Dec 2026",
     "is_today": true,
     "is_latest": true,
+    "winner": "METROPOLIS",
+    "cmp": 625.7,
+    "cms": 48.4,
+    "total_qualified": 109,
+    "regime": "CORRECTION_WATCH"
+  },
+  {
+    "date": "2026-12-02",
+    "display_date": "02 Dec 2026",
+    "is_today": false,
+    "is_latest": false,
     "winner": "MARINE",
     "cmp": 452.6,
     "cms": 20.4,
