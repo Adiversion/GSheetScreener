@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2026-12-05 03:03 IST",
+  "timestamp": "2026-12-05 03:35 IST",
   "trade_date": "2026-12-04",
   "trade_date_display": "04-Dec-2026",
   "is_today": false,
@@ -315,7 +315,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2026-12-05 03:03 IST",
+      "TIMESTAMP": "2026-12-05 03:35 IST",
       "SYMBOL": "APOLLO",
       "CMP": 454.8,
       "CMS_SCORE": 43.8,
@@ -340,7 +340,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-05 03:03 IST",
+      "TIMESTAMP": "2026-12-05 03:35 IST",
       "SYMBOL": "UNOMINDA",
       "CMP": 1430.0,
       "CMS_SCORE": 57.1,
@@ -365,7 +365,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-05 03:03 IST",
+      "TIMESTAMP": "2026-12-05 03:35 IST",
       "SYMBOL": "SUDEEPPHRM",
       "CMP": 1441.3,
       "CMS_SCORE": 47.3,
@@ -390,7 +390,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-05 03:03 IST",
+      "TIMESTAMP": "2026-12-05 03:35 IST",
       "SYMBOL": "AARTIPHARM",
       "CMP": 1070.7,
       "CMS_SCORE": 71.8,
@@ -5620,7 +5620,7 @@
       "IS_PRIME": true,
       "SETUP_QUALITY": "PRIME_LOW_RISK",
       "HIGH_52W": 10910.0,
-      "LOW_52W": 5428.51,
+      "LOW_52W": 5428.52,
       "INITIAL_STOP": 10127.78,
       "INITIAL_STOP_PCT": 6.1,
       "M1_TARGET": 12402.75,
