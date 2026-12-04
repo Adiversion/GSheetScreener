@@ -1,9 +1,20 @@
 [
   {
+    "date": "2026-12-04",
+    "display_date": "04 Dec 2026",
+    "is_today": false,
+    "is_latest": true,
+    "winner": "APOLLO",
+    "cmp": 454.8,
+    "cms": 43.8,
+    "total_qualified": 110,
+    "regime": "CORRECTION_WATCH"
+  },
+  {
     "date": "2026-12-03",
     "display_date": "03 Dec 2026",
-    "is_today": true,
-    "is_latest": true,
+    "is_today": false,
+    "is_latest": false,
     "winner": "METROPOLIS",
     "cmp": 625.7,
     "cms": 48.4,
@@ -17,7 +28,7 @@
     "is_latest": false,
     "winner": "MARINE",
     "cmp": 452.6,
-    "cms": 20.4,
+    "cms": 20.0,
     "total_qualified": 112,
     "regime": "CORRECTION_WATCH"
   },
@@ -28,8 +39,8 @@
     "is_latest": false,
     "winner": "BBOX",
     "cmp": 935.25,
-    "cms": 51.4,
-    "total_qualified": 116,
+    "cms": 50.9,
+    "total_qualified": 117,
     "regime": "CORRECTION_WATCH"
   },
   {
