@@ -4,11 +4,11 @@
     "display_date": "07 Dec 2026",
     "is_today": false,
     "is_latest": true,
-    "winner": "GROWW",
-    "cmp": 241.09,
-    "cms": 79.2,
-    "total_qualified": 118,
-    "regime": "CORRECTION_WATCH"
+    "winner": "TI",
+    "cmp": 570.85,
+    "cms": 17.4,
+    "total_qualified": 117,
+    "regime": "BULL_MARKET"
   },
   {
     "date": "2026-12-04",
@@ -19,7 +19,7 @@
     "cmp": 241.09,
     "cms": 81.5,
     "total_qualified": 110,
-    "regime": "CORRECTION_WATCH"
+    "regime": "BULL_MARKET"
   },
   {
     "date": "2026-12-03",
@@ -30,7 +30,7 @@
     "cmp": 625.7,
     "cms": 48.4,
     "total_qualified": 109,
-    "regime": "CORRECTION_WATCH"
+    "regime": "BULL_MARKET"
   },
   {
     "date": "2026-12-02",
@@ -41,7 +41,7 @@
     "cmp": 452.6,
     "cms": 20.0,
     "total_qualified": 112,
-    "regime": "CORRECTION_WATCH"
+    "regime": "BULL_MARKET"
   },
   {
     "date": "2026-12-01",
