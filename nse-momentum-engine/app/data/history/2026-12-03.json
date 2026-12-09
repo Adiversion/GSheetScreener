@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2026-12-09 05:45 IST",
+  "timestamp": "2026-12-09 06:23 IST",
   "trade_date": "2026-12-03",
   "trade_date_display": "03-Dec-2026",
   "is_today": false,
@@ -315,7 +315,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2026-12-09 05:45 IST",
+      "TIMESTAMP": "2026-12-09 06:23 IST",
       "SYMBOL": "METROPOLIS",
       "CMP": 625.7,
       "CMS_SCORE": 48.4,
@@ -340,7 +340,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-09 05:45 IST",
+      "TIMESTAMP": "2026-12-09 06:23 IST",
       "SYMBOL": "UNOMINDA",
       "CMP": 1430.0,
       "CMS_SCORE": 57.6,
@@ -365,7 +365,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-09 05:45 IST",
+      "TIMESTAMP": "2026-12-09 06:23 IST",
       "SYMBOL": "KAJARIACER",
       "CMP": 1249.1,
       "CMS_SCORE": 45.0,
@@ -390,7 +390,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-09 05:45 IST",
+      "TIMESTAMP": "2026-12-09 06:23 IST",
       "SYMBOL": "SUDEEPPHRM",
       "CMP": 1441.3,
       "CMS_SCORE": 48.8,
