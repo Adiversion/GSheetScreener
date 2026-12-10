@@ -1,13 +1,24 @@
 [
   {
-    "date": "2026-12-08",
-    "display_date": "08 Dec 2026",
+    "date": "2026-12-09",
+    "display_date": "09 Dec 2026",
     "is_today": false,
     "is_latest": true,
     "winner": "TI",
-    "cmp": 570.85,
-    "cms": 16.2,
-    "total_qualified": 101,
+    "cmp": 592.25,
+    "cms": 44.1,
+    "total_qualified": 113,
+    "regime": "BULL_MARKET"
+  },
+  {
+    "date": "2026-12-08",
+    "display_date": "08 Dec 2026",
+    "is_today": false,
+    "is_latest": false,
+    "winner": "TI",
+    "cmp": 592.25,
+    "cms": 42.5,
+    "total_qualified": 112,
     "regime": "BULL_MARKET"
   },
   {
