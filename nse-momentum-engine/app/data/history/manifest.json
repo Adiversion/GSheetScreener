@@ -1,13 +1,24 @@
 [
   {
-    "date": "2026-12-10",
-    "display_date": "10 Dec 2026",
+    "date": "2026-12-11",
+    "display_date": "11 Dec 2026",
     "is_today": false,
     "is_latest": true,
     "winner": "MARICO",
     "cmp": 938.5,
+    "cms": 64.0,
+    "total_qualified": 105,
+    "regime": "BULL_MARKET"
+  },
+  {
+    "date": "2026-12-10",
+    "display_date": "10 Dec 2026",
+    "is_today": false,
+    "is_latest": false,
+    "winner": "MARICO",
+    "cmp": 938.5,
     "cms": 66.5,
-    "total_qualified": 96,
+    "total_qualified": 99,
     "regime": "BULL_MARKET"
   },
   {
@@ -29,7 +40,7 @@
     "winner": "TI",
     "cmp": 592.25,
     "cms": 42.9,
-    "total_qualified": 112,
+    "total_qualified": 111,
     "regime": "BULL_MARKET"
   },
   {
@@ -39,8 +50,8 @@
     "is_latest": false,
     "winner": "ONEPOINT",
     "cmp": 82.5,
-    "cms": 63.9,
-    "total_qualified": 114,
+    "cms": 63.8,
+    "total_qualified": 115,
     "regime": "BULL_MARKET"
   },
   {
