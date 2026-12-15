@@ -1,13 +1,24 @@
 [
   {
+    "date": "2026-12-14",
+    "display_date": "14 Dec 2026",
+    "is_today": false,
+    "is_latest": true,
+    "winner": "MANAKCOAT",
+    "cmp": 192.71,
+    "cms": 90.1,
+    "total_qualified": 107,
+    "regime": "BULL_MARKET"
+  },
+  {
     "date": "2026-12-11",
     "display_date": "11 Dec 2026",
     "is_today": false,
-    "is_latest": true,
-    "winner": "MARICO",
-    "cmp": 938.5,
-    "cms": 64.0,
-    "total_qualified": 105,
+    "is_latest": false,
+    "winner": "SOLARA",
+    "cmp": 671.5,
+    "cms": 2.1,
+    "total_qualified": 106,
     "regime": "BULL_MARKET"
   },
   {
