@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2026-12-18 00:05 IST",
+  "timestamp": "2026-12-18 00:41 IST",
   "trade_date": "2026-12-14",
   "trade_date_display": "14-Dec-2026",
   "is_today": false,
@@ -315,7 +315,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2026-12-18 00:05 IST",
+      "TIMESTAMP": "2026-12-18 00:41 IST",
       "SYMBOL": "MANAKCOAT",
       "CMP": 192.71,
       "CMS_SCORE": 90.1,
@@ -340,7 +340,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-18 00:05 IST",
+      "TIMESTAMP": "2026-12-18 00:41 IST",
       "SYMBOL": "MOTILALOFS",
       "CMP": 1309.5,
       "CMS_SCORE": 89.2,
@@ -365,7 +365,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-18 00:05 IST",
+      "TIMESTAMP": "2026-12-18 00:41 IST",
       "SYMBOL": "MANKIND",
       "CMP": 2805.0,
       "CMS_SCORE": 75.5,
@@ -390,7 +390,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-18 00:05 IST",
+      "TIMESTAMP": "2026-12-18 00:41 IST",
       "SYMBOL": "MEDANTA",
       "CMP": 1540.4,
       "CMS_SCORE": 45.6,
