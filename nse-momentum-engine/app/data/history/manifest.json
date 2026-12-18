@@ -2,12 +2,12 @@
   {
     "date": "2026-12-18",
     "display_date": "18 Dec 2026",
-    "is_today": true,
+    "is_today": false,
     "is_latest": true,
-    "winner": "GROWW",
-    "cmp": 246.12,
-    "cms": 86.0,
-    "total_qualified": 113,
+    "winner": "INDGN",
+    "cmp": 709.4,
+    "cms": 68.9,
+    "total_qualified": 117,
     "regime": "BULL_MARKET"
   },
   {
