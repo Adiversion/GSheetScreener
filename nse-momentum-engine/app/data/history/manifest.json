@@ -1,13 +1,24 @@
 [
   {
+    "date": "2026-12-18",
+    "display_date": "18 Dec 2026",
+    "is_today": true,
+    "is_latest": true,
+    "winner": "GROWW",
+    "cmp": 246.12,
+    "cms": 86.0,
+    "total_qualified": 113,
+    "regime": "BULL_MARKET"
+  },
+  {
     "date": "2026-12-17",
     "display_date": "17 Dec 2026",
     "is_today": false,
-    "is_latest": true,
-    "winner": "BHEL",
-    "cmp": 447.05,
-    "cms": 30.2,
-    "total_qualified": 108,
+    "is_latest": false,
+    "winner": "INDGN",
+    "cmp": 709.4,
+    "cms": 68.1,
+    "total_qualified": 118,
     "regime": "BULL_MARKET"
   },
   {
@@ -17,8 +28,8 @@
     "is_latest": false,
     "winner": "BHEL",
     "cmp": 447.05,
-    "cms": 29.7,
-    "total_qualified": 113,
+    "cms": 29.5,
+    "total_qualified": 114,
     "regime": "BULL_MARKET"
   },
   {
