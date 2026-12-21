@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2026-12-22 03:17 IST",
+  "timestamp": "2026-12-22 03:41 IST",
   "trade_date": "2026-12-18",
   "trade_date_display": "18-Dec-2026",
   "is_today": false,
@@ -315,7 +315,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2026-12-22 03:17 IST",
+      "TIMESTAMP": "2026-12-22 03:41 IST",
       "SYMBOL": "GROWW",
       "CMP": 246.12,
       "CMS_SCORE": 86.0,
@@ -340,7 +340,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-22 03:17 IST",
+      "TIMESTAMP": "2026-12-22 03:41 IST",
       "SYMBOL": "MCX",
       "CMP": 4140.5,
       "CMS_SCORE": 80.2,
@@ -365,7 +365,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-22 03:17 IST",
+      "TIMESTAMP": "2026-12-22 03:41 IST",
       "SYMBOL": "KALYANKJIL",
       "CMP": 725.8,
       "CMS_SCORE": 73.6,
@@ -390,7 +390,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-22 03:17 IST",
+      "TIMESTAMP": "2026-12-22 03:41 IST",
       "SYMBOL": "AETHER",
       "CMP": 2015.6,
       "CMS_SCORE": 72.4,
