@@ -2,12 +2,12 @@
   {
     "date": "2026-12-22",
     "display_date": "22 Dec 2026",
-    "is_today": true,
+    "is_today": false,
     "is_latest": true,
-    "winner": "AKUMS",
-    "cmp": 956.35,
-    "cms": 70.8,
-    "total_qualified": 120,
+    "winner": "METROPOLIS",
+    "cmp": 662.8,
+    "cms": 58.6,
+    "total_qualified": 113,
     "regime": "BULL_MARKET"
   },
   {
