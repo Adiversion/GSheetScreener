@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2026-12-24 01:10 IST",
+  "timestamp": "2026-12-24 01:33 IST",
   "trade_date": "2026-12-22",
   "trade_date_display": "22-Dec-2026",
   "is_today": false,
@@ -317,7 +317,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2026-12-24 01:10 IST",
+      "TIMESTAMP": "2026-12-24 01:33 IST",
       "SYMBOL": "AKUMS",
       "CMP": 956.35,
       "CMS_SCORE": 70.8,
@@ -342,7 +342,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-24 01:10 IST",
+      "TIMESTAMP": "2026-12-24 01:33 IST",
       "SYMBOL": "KRISHNADEF",
       "CMP": 1581.5,
       "CMS_SCORE": 88.0,
@@ -367,7 +367,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-24 01:10 IST",
+      "TIMESTAMP": "2026-12-24 01:33 IST",
       "SYMBOL": "CYIENT",
       "CMP": 1494.8,
       "CMS_SCORE": 92.2,
@@ -392,7 +392,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-24 01:10 IST",
+      "TIMESTAMP": "2026-12-24 01:33 IST",
       "SYMBOL": "ACUTAAS",
       "CMP": 4443.5,
       "CMS_SCORE": 90.5,
