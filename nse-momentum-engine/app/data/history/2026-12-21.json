@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2026-12-25 01:09 IST",
+  "timestamp": "2026-12-25 01:36 IST",
   "trade_date": "2026-12-21",
   "trade_date_display": "21-Dec-2026",
   "is_today": false,
@@ -319,7 +319,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2026-12-25 01:09 IST",
+      "TIMESTAMP": "2026-12-25 01:36 IST",
       "SYMBOL": "METROPOLIS",
       "CMP": 662.8,
       "CMS_SCORE": 57.6,
@@ -344,7 +344,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-25 01:09 IST",
+      "TIMESTAMP": "2026-12-25 01:36 IST",
       "SYMBOL": "LUMAXTECH",
       "CMP": 2486.5,
       "CMS_SCORE": 71.5,
@@ -369,7 +369,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-25 01:09 IST",
+      "TIMESTAMP": "2026-12-25 01:36 IST",
       "SYMBOL": "ACUTAAS",
       "CMP": 4356.1,
       "CMS_SCORE": 91.8,
@@ -394,7 +394,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-25 01:09 IST",
+      "TIMESTAMP": "2026-12-25 01:36 IST",
       "SYMBOL": "ENGINERSIN",
       "CMP": 325.65,
       "CMS_SCORE": 48.4,
