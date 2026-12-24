@@ -2,12 +2,12 @@
   {
     "date": "2026-12-24",
     "display_date": "24 Dec 2026",
-    "is_today": true,
+    "is_today": false,
     "is_latest": true,
-    "winner": "TIMETECHNO",
-    "cmp": 204.28,
-    "cms": 28.9,
-    "total_qualified": 99,
+    "winner": "PETRONET",
+    "cmp": 339.35,
+    "cms": 54.6,
+    "total_qualified": 108,
     "regime": "BULL_MARKET"
   },
   {
