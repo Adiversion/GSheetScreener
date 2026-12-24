@@ -1,13 +1,24 @@
 [
   {
+    "date": "2026-12-24",
+    "display_date": "24 Dec 2026",
+    "is_today": true,
+    "is_latest": true,
+    "winner": "TIMETECHNO",
+    "cmp": 204.28,
+    "cms": 28.9,
+    "total_qualified": 99,
+    "regime": "BULL_MARKET"
+  },
+  {
     "date": "2026-12-23",
     "display_date": "23 Dec 2026",
     "is_today": false,
-    "is_latest": true,
-    "winner": "POONAWALLA",
-    "cmp": 528.15,
-    "cms": 55.3,
-    "total_qualified": 114,
+    "is_latest": false,
+    "winner": "PETRONET",
+    "cmp": 339.35,
+    "cms": 56.4,
+    "total_qualified": 117,
     "regime": "BULL_MARKET"
   },
   {
@@ -17,8 +28,8 @@
     "is_latest": false,
     "winner": "AKUMS",
     "cmp": 956.35,
-    "cms": 70.8,
-    "total_qualified": 120,
+    "cms": 70.6,
+    "total_qualified": 119,
     "regime": "BULL_MARKET"
   },
   {
@@ -28,8 +39,8 @@
     "is_latest": false,
     "winner": "METROPOLIS",
     "cmp": 662.8,
-    "cms": 58.0,
-    "total_qualified": 111,
+    "cms": 57.6,
+    "total_qualified": 110,
     "regime": "BULL_MARKET"
   },
   {
@@ -39,8 +50,8 @@
     "is_latest": false,
     "winner": "GROWW",
     "cmp": 246.12,
-    "cms": 86.0,
-    "total_qualified": 113,
+    "cms": 85.9,
+    "total_qualified": 112,
     "regime": "BULL_MARKET"
   },
   {
