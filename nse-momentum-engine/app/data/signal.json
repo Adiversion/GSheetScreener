@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2026-12-25 23:59 IST",
+  "timestamp": "2026-12-26 00:54 IST",
   "trade_date": "2026-12-24",
   "trade_date_display": "24-Dec-2026",
   "is_today": false,
@@ -319,7 +319,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2026-12-25 23:59 IST",
+      "TIMESTAMP": "2026-12-26 00:54 IST",
       "SYMBOL": "TIMETECHNO",
       "CMP": 204.28,
       "CMS_SCORE": 28.9,
@@ -344,7 +344,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-25 23:59 IST",
+      "TIMESTAMP": "2026-12-26 00:54 IST",
       "SYMBOL": "VIJAYA",
       "CMP": 1608.1,
       "CMS_SCORE": 34.9,
@@ -369,7 +369,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-25 23:59 IST",
+      "TIMESTAMP": "2026-12-26 00:54 IST",
       "SYMBOL": "TPLPLASTEH",
       "CMP": 83.76,
       "CMS_SCORE": 49.1,
@@ -394,7 +394,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2026-12-25 23:59 IST",
+      "TIMESTAMP": "2026-12-26 00:54 IST",
       "SYMBOL": "AETHER",
       "CMP": 2084.8,
       "CMS_SCORE": 67.1,
