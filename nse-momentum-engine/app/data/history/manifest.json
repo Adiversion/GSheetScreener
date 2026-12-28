@@ -1,9 +1,20 @@
 [
   {
+    "date": "2026-12-28",
+    "display_date": "28 Dec 2026",
+    "is_today": false,
+    "is_latest": true,
+    "winner": "TIMETECHNO",
+    "cmp": 204.28,
+    "cms": 30.2,
+    "total_qualified": 108,
+    "regime": "BULL_MARKET"
+  },
+  {
     "date": "2026-12-24",
     "display_date": "24 Dec 2026",
     "is_today": false,
-    "is_latest": true,
+    "is_latest": false,
     "winner": "TIMETECHNO",
     "cmp": 204.28,
     "cms": 28.9,
