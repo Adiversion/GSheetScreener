@@ -1,13 +1,24 @@
 [
   {
+    "date": "2026-12-29",
+    "display_date": "29 Dec 2026",
+    "is_today": false,
+    "is_latest": true,
+    "winner": "KRISHANA",
+    "cmp": 250.36,
+    "cms": 81.0,
+    "total_qualified": 104,
+    "regime": "BULL_MARKET"
+  },
+  {
     "date": "2026-12-28",
     "display_date": "28 Dec 2026",
     "is_today": false,
-    "is_latest": true,
-    "winner": "TIMETECHNO",
-    "cmp": 204.28,
-    "cms": 30.2,
-    "total_qualified": 108,
+    "is_latest": false,
+    "winner": "KRISHANA",
+    "cmp": 250.36,
+    "cms": 80.2,
+    "total_qualified": 103,
     "regime": "BULL_MARKET"
   },
   {
@@ -17,8 +28,8 @@
     "is_latest": false,
     "winner": "TIMETECHNO",
     "cmp": 204.28,
-    "cms": 28.9,
-    "total_qualified": 99,
+    "cms": 29.2,
+    "total_qualified": 98,
     "regime": "BULL_MARKET"
   },
   {
