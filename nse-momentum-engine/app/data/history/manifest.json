@@ -1,13 +1,24 @@
 [
   {
+    "date": "2026-12-31",
+    "display_date": "31 Dec 2026",
+    "is_today": false,
+    "is_latest": true,
+    "winner": "GROWW",
+    "cmp": 253.88,
+    "cms": 94.2,
+    "total_qualified": 79,
+    "regime": "BULL_MARKET"
+  },
+  {
     "date": "2026-12-30",
     "display_date": "30 Dec 2026",
     "is_today": false,
-    "is_latest": true,
-    "winner": "KRISHANA",
-    "cmp": 258.48,
-    "cms": 92.0,
-    "total_qualified": 93,
+    "is_latest": false,
+    "winner": "GROWW",
+    "cmp": 253.88,
+    "cms": 94.2,
+    "total_qualified": 80,
     "regime": "BULL_MARKET"
   },
   {
@@ -17,8 +28,8 @@
     "is_latest": false,
     "winner": "KRISHANA",
     "cmp": 258.48,
-    "cms": 90.7,
-    "total_qualified": 105,
+    "cms": 91.2,
+    "total_qualified": 104,
     "regime": "BULL_MARKET"
   },
   {
@@ -28,8 +39,8 @@
     "is_latest": false,
     "winner": "KRISHANA",
     "cmp": 250.36,
-    "cms": 80.2,
-    "total_qualified": 103,
+    "cms": 80.6,
+    "total_qualified": 102,
     "regime": "BULL_MARKET"
   },
   {
