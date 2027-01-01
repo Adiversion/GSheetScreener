@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2027-01-02 00:28 IST",
+  "timestamp": "2027-01-02 01:05 IST",
   "trade_date": "2027-01-01",
   "trade_date_display": "01-Jan-2027",
   "is_today": false,
@@ -317,7 +317,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2027-01-02 00:28 IST",
+      "TIMESTAMP": "2027-01-02 01:05 IST",
       "SYMBOL": "BALRAMCHIN",
       "CMP": 688.4,
       "CMS_SCORE": 8.0,
@@ -342,7 +342,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2027-01-02 00:28 IST",
+      "TIMESTAMP": "2027-01-02 01:05 IST",
       "SYMBOL": "JYOTICNC",
       "CMP": 1229.8,
       "CMS_SCORE": 63.1,
@@ -367,7 +367,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2027-01-02 00:28 IST",
+      "TIMESTAMP": "2027-01-02 01:05 IST",
       "SYMBOL": "KALYANKJIL",
       "CMP": 694.75,
       "CMS_SCORE": 52.7,
@@ -392,7 +392,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2027-01-02 00:28 IST",
+      "TIMESTAMP": "2027-01-02 01:05 IST",
       "SYMBOL": "ZOTA",
       "CMP": 1404.0,
       "CMS_SCORE": 13.3,
@@ -8043,10 +8043,10 @@
       "display_date": "31 Dec 2026",
       "is_today": false,
       "is_latest": false,
-      "winner": "GROWW",
-      "cmp": 253.88,
-      "cms": 94.2,
-      "total_qualified": 79,
+      "winner": "BALRAMCHIN",
+      "cmp": 688.4,
+      "cms": 7.1,
+      "total_qualified": 102,
       "regime": "BULL_MARKET"
     },
     {
@@ -8078,8 +8078,8 @@
       "is_latest": false,
       "winner": "KRISHANA",
       "cmp": 250.36,
-      "cms": 80.6,
-      "total_qualified": 102,
+      "cms": 80.8,
+      "total_qualified": 103,
       "regime": "BULL_MARKET"
     },
     {
