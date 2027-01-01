@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_SIGNAL",
-  "timestamp": "2027-01-02 02:28 IST",
+  "timestamp": "2027-01-02 02:54 IST",
   "trade_date": "2027-01-01",
   "trade_date_display": "01-Jan-2027",
   "is_today": false,
@@ -317,7 +317,7 @@
   "rows": [
     {
       "STATUS": "ACTIVE_SIGNAL",
-      "TIMESTAMP": "2027-01-02 02:28 IST",
+      "TIMESTAMP": "2027-01-02 02:54 IST",
       "SYMBOL": "BALRAMCHIN",
       "CMP": 688.4,
       "CMS_SCORE": 8.0,
@@ -342,7 +342,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2027-01-02 02:28 IST",
+      "TIMESTAMP": "2027-01-02 02:54 IST",
       "SYMBOL": "JYOTICNC",
       "CMP": 1229.8,
       "CMS_SCORE": 63.1,
@@ -367,7 +367,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2027-01-02 02:28 IST",
+      "TIMESTAMP": "2027-01-02 02:54 IST",
       "SYMBOL": "KALYANKJIL",
       "CMP": 694.75,
       "CMS_SCORE": 52.7,
@@ -392,7 +392,7 @@
     },
     {
       "STATUS": "ALTERNATE",
-      "TIMESTAMP": "2027-01-02 02:28 IST",
+      "TIMESTAMP": "2027-01-02 02:54 IST",
       "SYMBOL": "ZOTA",
       "CMP": 1404.0,
       "CMS_SCORE": 13.3,
