@@ -1,13 +1,24 @@
 [
   {
+    "date": "2027-01-01",
+    "display_date": "01 Jan 2027",
+    "is_today": false,
+    "is_latest": true,
+    "winner": "BALRAMCHIN",
+    "cmp": 688.4,
+    "cms": 8.0,
+    "total_qualified": 102,
+    "regime": "BULL_MARKET"
+  },
+  {
     "date": "2026-12-31",
     "display_date": "31 Dec 2026",
     "is_today": false,
-    "is_latest": true,
-    "winner": "GROWW",
-    "cmp": 253.88,
-    "cms": 94.2,
-    "total_qualified": 79,
+    "is_latest": false,
+    "winner": "BALRAMCHIN",
+    "cmp": 688.4,
+    "cms": 7.1,
+    "total_qualified": 102,
     "regime": "BULL_MARKET"
   },
   {
@@ -39,8 +50,8 @@
     "is_latest": false,
     "winner": "KRISHANA",
     "cmp": 250.36,
-    "cms": 80.6,
-    "total_qualified": 102,
+    "cms": 80.8,
+    "total_qualified": 103,
     "regime": "BULL_MARKET"
   },
   {
